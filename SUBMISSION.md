@@ -1,8 +1,8 @@
 Submission Header: Problem 1 - High-Precision Bond Pricing Engine
 Candidate Name: Anshila Pradhan
 Institution & Roll Identifier: VIT Bhopal | 23BCE11576
-GitHub Repository Link: [URL]
-Target Commit Hash: [SHA]
+GitHub Repository Link: https://github.com/YOUR_GITHUB_USERNAME/yubi-challenge-anshila-pradhan
+Target Commit Hash: 4f5057b400c1bc4f2692eb4fa3412942c0e397b4
 
 ## 1. Problem Definition
 Institutional debt platforms require a deterministic, auditable bond pricing engine that maps arbitrary term sheets, holiday calendars, and zero-rate curves to exact clean/dirty prices, yields, risk sensitivities, and demand-elasticity projections. Spreadsheet calculators fail on stub periods, month-end leap-year rolls, and business-day shifts, while naive per-bond Python loops cannot scale to portfolio-wide stress shocks. The system must enforce strict mathematical invariants, match QuantLib benchmarks, and run reproducibly inside a minimal container.
