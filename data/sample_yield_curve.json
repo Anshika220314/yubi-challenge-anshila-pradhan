@@ -1,0 +1,15 @@
+{
+  "anchor_date": "2026-06-15",
+  "day_count": "Act/365F",
+  "compounding": "CONTINUOUS",
+  "points": [
+    {"tenor_years": 0.25, "rate": 0.0645},
+    {"tenor_years": 0.50, "rate": 0.0655},
+    {"tenor_years": 1.00, "rate": 0.0670},
+    {"tenor_years": 2.00, "rate": 0.0688},
+    {"tenor_years": 3.00, "rate": 0.0702},
+    {"tenor_years": 5.00, "rate": 0.0724},
+    {"tenor_years": 7.00, "rate": 0.0738},
+    {"tenor_years": 10.00, "rate": 0.0752}
+  ]
+}

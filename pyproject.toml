@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools==75.6.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-bond-engine"
+version = "1.0.0"
+description = "Deterministic, high-throughput bond pricing engine with day-count conventions, schedules, risk metrics, batch pricing, and demand elasticity."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = {text = "MIT"}
+authors = [
+  {name = "Anshila Pradhan"}
+]
+dependencies = [
+  "numpy==2.1.3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest==8.3.4",
+  "hypothesis==6.122.1",
+  "QuantLib==1.36",
+]
+
+[project.scripts]
+bond-engine = "bond_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

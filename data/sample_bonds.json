@@ -1,0 +1,81 @@
+{
+  "bonds": [
+    {
+      "bond_id": "IN_GSEC_2031",
+      "face_value": 100.0,
+      "coupon_rate": 0.0718,
+      "issue_date": "2024-06-15",
+      "maturity_date": "2031-06-15",
+      "frequency": "SEMIANNUAL",
+      "day_count": "Act/Act ICMA",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_convention": "SHORT_FRONT",
+      "end_of_month": false,
+      "currency": "INR"
+    },
+    {
+      "bond_id": "CORP_AA_2029",
+      "face_value": 1000.0,
+      "coupon_rate": 0.0825,
+      "issue_date": "2025-05-01",
+      "maturity_date": "2029-09-15",
+      "frequency": "SEMIANNUAL",
+      "day_count": "30/360",
+      "business_day_convention": "FOLLOWING",
+      "stub_convention": "SHORT_FRONT",
+      "end_of_month": false,
+      "currency": "INR"
+    },
+    {
+      "bond_id": "NBFC_QTR_2028",
+      "face_value": 100.0,
+      "coupon_rate": 0.0890,
+      "issue_date": "2025-04-10",
+      "maturity_date": "2028-11-20",
+      "frequency": "QUARTERLY",
+      "day_count": "Act/365F",
+      "business_day_convention": "MODIFIED_PRECEDING",
+      "stub_convention": "LONG_BACK",
+      "end_of_month": false,
+      "currency": "INR"
+    },
+    {
+      "bond_id": "EOM_LEAP_2028",
+      "face_value": 100.0,
+      "coupon_rate": 0.0750,
+      "issue_date": "2024-02-29",
+      "maturity_date": "2028-02-29",
+      "frequency": "SEMIANNUAL",
+      "day_count": "Act/Act ICMA",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_convention": "SHORT_FRONT",
+      "end_of_month": true,
+      "currency": "INR"
+    },
+    {
+      "bond_id": "ZERO_COUPON_2030",
+      "face_value": 100.0,
+      "coupon_rate": 0.0,
+      "issue_date": "2025-06-15",
+      "maturity_date": "2030-06-15",
+      "frequency": "ZERO",
+      "day_count": "Act/365F",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "yield_frequency": 1,
+      "currency": "INR"
+    },
+    {
+      "bond_id": "MONTHLY_2027",
+      "face_value": 100.0,
+      "coupon_rate": 0.0790,
+      "issue_date": "2026-01-10",
+      "maturity_date": "2027-08-25",
+      "frequency": "MONTHLY",
+      "day_count": "30/360",
+      "business_day_convention": "PRECEDING",
+      "stub_convention": "SHORT_BACK",
+      "end_of_month": false,
+      "currency": "INR"
+    }
+  ]
+}
