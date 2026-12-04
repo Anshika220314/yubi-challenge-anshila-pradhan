@@ -89,6 +89,12 @@ def _build_parser() -> argparse.ArgumentParser:
     p_eval.add_argument("--settlement", type=str, default="2026-06-15", help="Evaluation settlement date.")
     p_eval.add_argument("--json", action="store_true", help="Emit JSON output.")
 
+    # serve
+    p_serve = sub.add_parser("serve", help="Start the interactive local web UI.")
+    p_serve.add_argument("--host", type=str, default="127.0.0.1", help="Bind host (default: 127.0.0.1).")
+    p_serve.add_argument("--port", type=int, default=8000, help="Listen port (default: 8000).")
+    p_serve.add_argument("--data-dir", type=Path, default=Path("data"), help="Directory containing sample data.")
+
     return parser
 
 
@@ -355,6 +361,13 @@ def main(argv: Sequence[str] | None = None) -> int:
             return _cmd_elasticity(args)
         if args.command == "evaluate":
             return _cmd_evaluate(args)
+        if args.command == "serve":
+            if not (1 <= args.port <= 65535):
+                raise ValidationError(f"--port must be between 1 and 65535, got {args.port}.")
+            from bond_engine.web import serve_ui
+
+            serve_ui(host=args.host, port=args.port, data_dir=args.data_dir)
+            return 0
         raise ValidationError(f"Unknown command '{args.command}'.")
     except ValidationError as exc:
         print(f"Error: {exc}", file=sys.stderr)

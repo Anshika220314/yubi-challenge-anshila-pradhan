@@ -1,5 +1,3 @@
-# syntax=docker/dockerfile:1.7
-
 FROM python:3.12.7-slim-bookworm AS base
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
@@ -35,6 +33,8 @@ CMD ["evaluate", "--data-dir", "data"]
 FROM runtime AS test
 
 USER root
+ENV PYTEST_ADDOPTS="-o cache_dir=/tmp/pytest_cache" \
+    HYPOTHESIS_DATABASE_DIRECTORY=/tmp/hypothesis
 COPY pyproject.toml requirements-dev.lock ./
 RUN pip install --no-deps -r requirements-dev.lock
 COPY tests ./tests

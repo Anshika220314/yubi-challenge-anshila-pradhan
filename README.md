@@ -16,7 +16,8 @@ yubi-challenge-anshila-pradhan/
 │   ├── batch.py       # Compiled rectangular NumPy cash-flow tensors & vectorized valuation
 │   ├── elasticity.py  # Log-log OLS price elasticity of demand + exact Student-t CI
 │   ├── io.py          # Strict JSON/CSV loaders for term sheets, curves, holidays, demand
-│   └── cli.py         # Subcommands: price, ytm, batch, elasticity, evaluate
+│   ├── cli.py         # Subcommands: price, ytm, batch, elasticity, evaluate, serve
+│   └── web.py         # Zero-dependency interactive web UI and JSON API server
 ├── tests/             # Unit, edge-case, Hypothesis property, and QuantLib agreement tests
 ├── data/              # Sample portfolio, zero curve, holiday calendar, and demand CSV
 ├── Dockerfile         # Multi-stage pinned Python 3.12.7 container (prod excludes QuantLib)
@@ -46,6 +47,12 @@ Builds the pinned `python:3.12.7-slim-bookworm` production container (`requireme
 ```bash
 make test
 ```
+
+### Launch Interactive Web UI (Docker)
+```bash
+make serve
+```
+Starts the zero-dependency web dashboard at `http://127.0.0.1:8000` for interactive curve/yield/YTM pricing, risk inspection, and schedule visualization.
 
 ### Local CLI Usage (Python 3.12 Virtual Environment)
 ```bash
